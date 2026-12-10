@@ -1,0 +1,435 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flight &amp; Hotel Booking — Velvet Routes Holidays</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3f34a576a94291db===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold-accent': '#C4983E',
+        'success': '#1E6B45',
+        'warning': '#9A5B00',
+        'light-primary': '#380732',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4F1D47',
+        'light-on-primary-container': '#FFECF6',
+        'light-secondary': '#7B5800',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EFBF61',
+        'light-on-secondary-container': '#261900',
+        'light-tertiary': '#0D1C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#1C3300',
+        'light-on-tertiary-container': '#DBFCB2',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F1',
+        'light-on-background': '#1E1B14',
+        'light-surface': '#FFF8F1',
+        'light-surface-dim': '#E1D9CD',
+        'light-surface-bright': '#FFF8F1',
+        'light-surface-container-lowest': '#FFFDF9',
+        'light-surface-container-low': '#F8F0E4',
+        'light-surface-container': '#F2E6D6',
+        'light-surface-container-high': '#ECE0CE',
+        'light-surface-container-highest': '#E5D8C2',
+        'light-on-surface': '#1E1B14',
+        'light-surface-variant': '#EFE2EE',
+        'light-on-surface-variant': '#4F434B',
+        'light-outline': '#81737B',
+        'light-outline-variant': '#DFD0BC',
+        'light-inverse-surface': '#343028',
+        'light-inverse-on-surface': '#F8F0E4',
+        'light-inverse-primary': '#F7B1E4',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#F7B1E4',
+        'dark-on-primary': '#4F1D47',
+        'dark-primary-container': '#4F1D47',
+        'dark-on-primary-container': '#FFECF6',
+        'dark-secondary': '#EFBF61',
+        'dark-on-secondary': '#412D00',
+        'dark-secondary-container': '#815D00',
+        'dark-on-secondary-container': '#FFDB9D',
+        'dark-tertiary': '#BACE98',
+        'dark-on-tertiary': '#26350E',
+        'dark-tertiary-container': '#132100',
+        'dark-on-tertiary-container': '#DBFCB2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#16130C',
+        'dark-on-background': '#E9E1D6',
+        'dark-surface': '#16130C',
+        'dark-surface-dim': '#16130C',
+        'dark-surface-bright': '#3D3931',
+        'dark-surface-container-lowest': '#110E08',
+        'dark-surface-container-low': '#1E1B14',
+        'dark-surface-container': '#221F18',
+        'dark-surface-container-high': '#2D2A22',
+        'dark-surface-container-highest': '#38342C',
+        'dark-on-surface': '#E9E1D6',
+        'dark-surface-variant': '#4F434B',
+        'dark-on-surface-variant': '#D3C2CB',
+        'dark-outline': '#9B8D95',
+        'dark-outline-variant': '#4F434B',
+        'dark-inverse-surface': '#E9E1D6',
+        'dark-inverse-on-surface': '#343028',
+        'dark-inverse-primary': '#844B78',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&amp;family=Poppins:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-8 h-20 flex items-center justify-between gap-6">
+        <a href="../homepage/Homepage.html" class="flex items-center gap-3 shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrASgm7F6bMRkLkdHpy67t9YEjA7A5KC6m2JdWiZ4Kn9hE9kDhYfiVtRKcJXJU1ynmX0JJ7oYiMaFvYZVHzqKORvWqzevT06ABi9Fq9iQaZJnRjn3UCQ3oku1en1Vk5z_h1xJlUNZmA7Mul3aMX1py0LY-uPMXXBYLS8wkxpR49yw6YTIodbanHp3z31rgPQTgz-RHCrLjpBinTrOr561I5orTuYZyrzbV3sivnKOu3DdzX6IZSSyQCd1w" alt="Velvet Routes Holidays" class="h-12 w-12 rounded-full object-cover border-2 border-gold-accent" data-stitch-original-src="e48aa1a390e1a77f===../../uploads/logo-vr-updated-1-1-d65e1d.png">
+          <div class="flex flex-col">
+            <span class="font-headline font-bold text-headline-md text-light-primary leading-none tracking-tight" data-design-text-token="headline-md">Velvet Routes</span>
+            <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-secondary uppercase tracking-widest mt-0.5" data-design-text-token="label-sm">
+              <span class="w-3 h-px bg-gold-accent" aria-hidden="true"></span>
+              Holidays
+              <span class="w-3 h-px bg-gold-accent" aria-hidden="true"></span>
+            </span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-8">
+          <a href="../homepage/Homepage.html" class="py-2 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-primary font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">Home</a>
+          <a href="../tour-packages/TourPackages.html" class="py-2 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-primary font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">Tour Packages</a>
+          <a href="../flight-hotel-booking/FlightHotelBooking.html" aria-current="page" class="py-2 border-b-2 border-light-primary text-light-primary font-label text-label-lg" data-design-text-token="label-lg">Flights &amp; Hotels</a>
+          <a href="../visa-passport/VisaPassportHub.html" class="py-2 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-primary font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">Visa &amp; Passport</a>
+        </nav>
+
+        <div class="flex items-center gap-3 shrink-0">
+          <a data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" href="https://wa.me/918301814424?text=Hello%20Velvet%20Routes%20Holidays%2C%20I%20would%20like%20help%20booking%20flights%20or%20hotels." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">support_agent</span>
+            <span data-design-text-token="label-lg">Talk to an Advisor</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-[1280px] mx-auto px-8 py-12 w-full flex flex-col gap-10">
+
+      <!-- Header + Mode Switcher -->
+      <section class="rounded-xl bg-light-surface-container-low border border-light-outline-variant p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div>
+          <h1 class="font-display text-display-md text-light-on-surface" data-design-text-token="display-md">Flight &amp; Hotel Enquiry</h1>
+          <p class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Share your route, travel dates, and family requirements—our desk sends best available fares &amp; stays directly on WhatsApp.</p>
+        </div>
+        <!-- COMPONENT: tabs-with-icon -->
+        <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon" class="shrink-0">
+          <div role="tablist" aria-label="Enquiry type" class="inline-flex items-center gap-2 p-1.5 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant">
+            <button role="tab" type="button" aria-selected="true" onclick="switchBookingPanel(&#39;flights&#39;, this)" class="bk-tab inline-flex items-center gap-2 px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">flight</span>
+              <span data-design-text-token="label-lg">Flight Enquiry</span>
+            </button>
+            <button role="tab" type="button" aria-selected="false" onclick="switchBookingPanel(&#39;hotels&#39;, this)" class="bk-tab inline-flex items-center gap-2 px-4 py-2 rounded text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">hotel</span>
+              <span data-design-text-token="label-lg">Hotel Enquiry</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Flight Fare Enquiry Form -->
+      <section id="panel-flights" class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-8 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-4 flex flex-col gap-3">
+          <span class="self-start px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Family &amp; Group Fares</span>
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Request Flight Fares</h2>
+          <p class="text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            We check live airline inventory, adjacent family seating, extra baggage allowances, and flexible return options—no automated rate guesswork.
+          </p>
+          <ul class="flex flex-col gap-2 text-body-sm text-light-on-surface pt-2">
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-success text-title-md" aria-hidden="true">check_circle</span> <span>One-way, round-trip &amp; multi-city routes</span></li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-success text-title-md" aria-hidden="true">check_circle</span> <span>Infant bassinet &amp; child meal requests</span></li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-success text-title-md" aria-hidden="true">check_circle</span> <span>Direct fare options sent to your WhatsApp</span></li>
+          </ul>
+        </div>
+
+        <form onsubmit="event.preventDefault(); sendFlightWhatsApp();" class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Origin city / airport</span>
+            <input id="fl-origin" type="text" required placeholder="e.g., Kochi (COK) or Mumbai (BOM)" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Destination city / airport</span>
+            <input id="fl-dest" type="text" required placeholder="e.g., Zurich (ZRH) or Dubai (DXB)" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+          <label class="sm:col-span-2 flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Travel date(s)</span>
+            <input id="fl-dates" type="text" required placeholder="e.g., 14 May 2027 – 22 May 2027 (or One-way)" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+
+          <div class="sm:col-span-2 grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Adults (12+ yrs)</span>
+              <input id="fl-adults" type="number" min="1" value="2" required class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Children (2–11 yrs)</span>
+              <input id="fl-children" type="number" min="0" value="1" required class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Infants (&lt;2 yrs)</span>
+              <input id="fl-infants" type="number" min="0" value="0" required class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+          </div>
+
+          <div id="fl-confirm" class="hidden sm:col-span-2 rounded p-3 bg-light-tertiary-container text-light-on-tertiary-container text-body-sm flex items-center justify-between gap-2" data-design-text-token="body-sm">
+            <span>Opening WhatsApp with your flight enquiry.</span>
+            <a id="fl-wa-link" href="https://wa.me/918301814424" target="_blank" rel="noopener noreferrer" class="font-label underline shrink-0">Open Chat</a>
+          </div>
+
+          <div class="sm:col-span-2 flex justify-end pt-2">
+            <button type="submit" class="inline-flex items-center gap-2 px-6 py-3 rounded bg-success text-light-on-primary font-label text-label-lg hover:opacity-95 transition-opacity duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg">Send Flight Enquiry on WhatsApp</span>
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Hotel Stay Enquiry Form -->
+      <section id="panel-hotels" class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-8 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-4 flex flex-col gap-3">
+          <span class="self-start px-3 py-1 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-sm" data-design-text-token="label-sm">Vetted Family Stays</span>
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Request Hotel Options</h2>
+          <p class="text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Tell us your destination, travel dates, family size, and room count—we will curate interconnecting rooms, family suites, and resorts with breakfast.
+          </p>
+          <ul class="flex flex-col gap-2 text-body-sm text-light-on-surface pt-2">
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-success text-title-md" aria-hidden="true">check_circle</span> <span>Interconnecting &amp; family suites</span></li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-success text-title-md" aria-hidden="true">check_circle</span> <span>4-star boutique, 5-star &amp; private villas</span></li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-success text-title-md" aria-hidden="true">check_circle</span> <span>Custom quotes sent directly on WhatsApp</span></li>
+          </ul>
+        </div>
+
+        <form onsubmit="event.preventDefault(); sendHotelWhatsApp();" class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Origin / traveler city</span>
+            <input id="ht-origin" type="text" required placeholder="e.g., Kochi or Bengaluru" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Destination city / area</span>
+            <input id="ht-dest" type="text" required placeholder="e.g., Zurich, Bali Ubud, or Dubai" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Check-in &amp; check-out dates</span>
+            <input id="ht-dates" type="text" required placeholder="e.g., 14 May 2027 – 20 May 2027" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Number of rooms required</span>
+            <input id="ht-rooms" type="number" min="1" value="1" required class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+
+          <div class="sm:col-span-2 grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Adults (12+ yrs)</span>
+              <input id="ht-adults" type="number" min="1" value="2" required class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Children (2–11 yrs)</span>
+              <input id="ht-children" type="number" min="0" value="1" required class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Infants (&lt;2 yrs)</span>
+              <input id="ht-infants" type="number" min="0" value="0" required class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+          </div>
+
+          <div id="ht-confirm" class="hidden sm:col-span-2 rounded p-3 bg-light-tertiary-container text-light-on-tertiary-container text-body-sm flex items-center justify-between gap-2" data-design-text-token="body-sm">
+            <span>Opening WhatsApp with your hotel enquiry.</span>
+            <a id="ht-wa-link" href="https://wa.me/918301814424" target="_blank" rel="noopener noreferrer" class="font-label underline shrink-0">Open Chat</a>
+          </div>
+
+          <div class="sm:col-span-2 flex justify-end pt-2">
+            <button type="submit" class="inline-flex items-center gap-2 px-6 py-3 rounded bg-success text-light-on-primary font-label text-label-lg hover:opacity-95 transition-opacity duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg">Send Hotel Enquiry on WhatsApp</span>
+            </button>
+          </div>
+        </form>
+      </section>
+
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-light-surface-container-low border-t border-light-outline-variant mt-auto">
+      <div class="max-w-[1280px] mx-auto px-8 py-12 grid grid-cols-1 md:grid-cols-12 gap-8">
+        <div class="md:col-span-4 flex flex-col gap-3">
+          <div class="flex items-center gap-3">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrASgm7F6bMRkLkdHpy67t9YEjA7A5KC6m2JdWiZ4Kn9hE9kDhYfiVtRKcJXJU1ynmX0JJ7oYiMaFvYZVHzqKORvWqzevT06ABi9Fq9iQaZJnRjn3UCQ3oku1en1Vk5z_h1xJlUNZmA7Mul3aMX1py0LY-uPMXXBYLS8wkxpR49yw6YTIodbanHp3z31rgPQTgz-RHCrLjpBinTrOr561I5orTuYZyrzbV3sivnKOu3DdzX6IZSSyQCd1w" alt="Velvet Routes Holidays" class="h-10 w-10 rounded-full object-cover border-2 border-gold-accent" data-stitch-original-src="e48aa1a390e1a77f===../../uploads/logo-vr-updated-1-1-d65e1d.png">
+            <div class="flex flex-col">
+              <span class="font-headline font-bold text-headline-md text-light-primary leading-none tracking-tight" data-design-text-token="headline-md">Velvet Routes</span>
+              <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-secondary uppercase tracking-widest mt-0.5" data-design-text-token="label-sm">
+                <span class="w-3 h-px bg-gold-accent" aria-hidden="true"></span>
+                Holidays
+                <span class="w-3 h-px bg-gold-accent" aria-hidden="true"></span>
+              </span>
+            </div>
+          </div>
+          <p class="text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+            Where every travel starts with trust. Bespoke family holidays, enthusiast expeditions, flight &amp; hotel bookings, and complete visa &amp; passport concierge.
+          </p>
+        </div>
+        <div class="md:col-span-3 flex flex-col gap-2">
+          <h4 class="font-label text-label-md text-light-on-surface uppercase tracking-wider" data-design-text-token="label-md">Travel Services</h4>
+          <a href="../tour-packages/TourPackages.html" class="text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Customised Tour Packages</a>
+          <a href="../flight-hotel-booking/FlightHotelBooking.html" class="text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Flight &amp; Hotel Booking</a>
+          <a href="../visa-passport/VisaPassportHub.html" class="text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">All Visa Services</a>
+          <a href="../visa-passport/VisaPassportHub.html" class="text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Passport Appointments</a>
+        </div>
+        <div class="md:col-span-5 flex flex-col gap-2">
+          <h4 class="font-label text-label-md text-light-on-surface uppercase tracking-wider" data-design-text-token="label-md">Concierge Desk</h4>
+          <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">2C, Sreekrishnapadam, Sastha Road, Thiruvambady, Thrissur, Kerala</p>
+          <p class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">reservations@velvetrouteholidays.com · +918301814424</p>
+          <p class="text-body-sm text-light-on-surface-variant flex items-center gap-1.5" data-design-text-token="body-sm">
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">photo_camera</span>
+            <span>Instagram: @vr_velvetroutes</span>
+          </p>
+          <a href="https://wa.me/918301814424?text=Hello%20Velvet%20Routes%20Holidays%2C%20I%20would%20like%20help%20with%20flight%20or%20hotel%20bookings." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-body-sm font-label text-success hover:underline self-start" data-design-text-token="body-sm">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span>WhatsApp Concierge: +918301814424</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp Quick-Chat Button -->
+    <a href="https://wa.me/918301814424?text=Hello%20Velvet%20Routes%20Holidays%2C%20I%20would%20like%20help%20booking%20flights%20or%20hotels." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp with Velvet Routes Holidays" class="fixed bottom-6 right-6 z-40 inline-flex items-center gap-2 px-5 py-3 rounded-full bg-success text-light-on-primary font-label text-label-lg shadow-lg hover:opacity-95 transition-opacity duration-state-change">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+      <span data-design-text-token="label-lg">WhatsApp Us</span>
+    </a>
+
+  </div>
+
+  <script>
+    function sendFlightWhatsApp() {
+      var origin = document.getElementById('fl-origin').value.trim();
+      var dest = document.getElementById('fl-dest').value.trim();
+      var dates = document.getElementById('fl-dates').value.trim();
+      var adults = document.getElementById('fl-adults').value;
+      var children = document.getElementById('fl-children').value;
+      var infants = document.getElementById('fl-infants').value;
+      var msg = 'Hello Velvet Routes Holidays, I would like a flight fare enquiry.%0AOrigin: ' + encodeURIComponent(origin) + '%0ADestination: ' + encodeURIComponent(dest) + '%0ATravel Date(s): ' + encodeURIComponent(dates) + '%0APax: ' + adults + ' Adults, ' + children + ' Children, ' + infants + ' Infants';
+      var url = 'https://wa.me/918301814424?text=' + msg;
+      document.getElementById('fl-wa-link').href = url;
+      document.getElementById('fl-confirm').classList.remove('hidden');
+      window.open(url, '_blank', 'noopener,noreferrer');
+    }
+
+    function sendHotelWhatsApp() {
+      var origin = document.getElementById('ht-origin').value.trim();
+      var dest = document.getElementById('ht-dest').value.trim();
+      var dates = document.getElementById('ht-dates').value.trim();
+      var rooms = document.getElementById('ht-rooms').value;
+      var adults = document.getElementById('ht-adults').value;
+      var children = document.getElementById('ht-children').value;
+      var infants = document.getElementById('ht-infants').value;
+      var msg = 'Hello Velvet Routes Holidays, I would like a hotel enquiry.%0AOrigin: ' + encodeURIComponent(origin) + '%0ADestination: ' + encodeURIComponent(dest) + '%0ATravel Date(s): ' + encodeURIComponent(dates) + '%0ARooms Required: ' + rooms + '%0APax: ' + adults + ' Adults, ' + children + ' Children, ' + infants + ' Infants';
+      var url = 'https://wa.me/918301814424?text=' + msg;
+      document.getElementById('ht-wa-link').href = url;
+      document.getElementById('ht-confirm').classList.remove('hidden');
+      window.open(url, '_blank', 'noopener,noreferrer');
+    }
+
+    function switchBookingPanel(mode, btn) {
+      document.querySelectorAll('.bk-tab').forEach(function (el) {
+        el.setAttribute('aria-selected', 'false');
+        el.classList.remove('bg-light-primary', 'text-light-on-primary');
+        el.classList.add('text-light-on-surface-variant');
+      });
+      btn.setAttribute('aria-selected', 'true');
+      btn.classList.add('bg-light-primary', 'text-light-on-primary');
+      btn.classList.remove('text-light-on-surface-variant');
+
+      if (mode === 'hotels') {
+        document.getElementById('panel-hotels').scrollIntoView({ behavior: 'smooth' });
+      } else {
+        document.getElementById('panel-flights').scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+  </script>
+
+
+</body></html>

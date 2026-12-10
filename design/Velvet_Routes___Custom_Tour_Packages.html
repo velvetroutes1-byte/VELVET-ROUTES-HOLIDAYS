@@ -1,0 +1,779 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Custom Tour Packages — Velvet Routes Holidays</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3f34a576a94291db===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold-accent': '#C4983E',
+        'success': '#1E6B45',
+        'warning': '#9A5B00',
+        'light-primary': '#380732',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4F1D47',
+        'light-on-primary-container': '#FFECF6',
+        'light-secondary': '#7B5800',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EFBF61',
+        'light-on-secondary-container': '#261900',
+        'light-tertiary': '#0D1C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#1C3300',
+        'light-on-tertiary-container': '#DBFCB2',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F1',
+        'light-on-background': '#1E1B14',
+        'light-surface': '#FFF8F1',
+        'light-surface-dim': '#E1D9CD',
+        'light-surface-bright': '#FFF8F1',
+        'light-surface-container-lowest': '#FFFDF9',
+        'light-surface-container-low': '#F8F0E4',
+        'light-surface-container': '#F2E6D6',
+        'light-surface-container-high': '#ECE0CE',
+        'light-surface-container-highest': '#E5D8C2',
+        'light-on-surface': '#1E1B14',
+        'light-surface-variant': '#EFE2EE',
+        'light-on-surface-variant': '#4F434B',
+        'light-outline': '#81737B',
+        'light-outline-variant': '#DFD0BC',
+        'light-inverse-surface': '#343028',
+        'light-inverse-on-surface': '#F8F0E4',
+        'light-inverse-primary': '#F7B1E4',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#F7B1E4',
+        'dark-on-primary': '#4F1D47',
+        'dark-primary-container': '#4F1D47',
+        'dark-on-primary-container': '#FFECF6',
+        'dark-secondary': '#EFBF61',
+        'dark-on-secondary': '#412D00',
+        'dark-secondary-container': '#815D00',
+        'dark-on-secondary-container': '#FFDB9D',
+        'dark-tertiary': '#BACE98',
+        'dark-on-tertiary': '#26350E',
+        'dark-tertiary-container': '#132100',
+        'dark-on-tertiary-container': '#DBFCB2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#16130C',
+        'dark-on-background': '#E9E1D6',
+        'dark-surface': '#16130C',
+        'dark-surface-dim': '#16130C',
+        'dark-surface-bright': '#3D3931',
+        'dark-surface-container-lowest': '#110E08',
+        'dark-surface-container-low': '#1E1B14',
+        'dark-surface-container': '#221F18',
+        'dark-surface-container-high': '#2D2A22',
+        'dark-surface-container-highest': '#38342C',
+        'dark-on-surface': '#E9E1D6',
+        'dark-surface-variant': '#4F434B',
+        'dark-on-surface-variant': '#D3C2CB',
+        'dark-outline': '#9B8D95',
+        'dark-outline-variant': '#4F434B',
+        'dark-inverse-surface': '#E9E1D6',
+        'dark-inverse-on-surface': '#343028',
+        'dark-inverse-primary': '#844B78',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&amp;family=Poppins:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-8 h-20 flex items-center justify-between gap-6">
+        <a href="../homepage/Homepage.html" class="flex items-center gap-3 shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrASgm7F6bMRkLkdHpy67t9YEjA7A5KC6m2JdWiZ4Kn9hE9kDhYfiVtRKcJXJU1ynmX0JJ7oYiMaFvYZVHzqKORvWqzevT06ABi9Fq9iQaZJnRjn3UCQ3oku1en1Vk5z_h1xJlUNZmA7Mul3aMX1py0LY-uPMXXBYLS8wkxpR49yw6YTIodbanHp3z31rgPQTgz-RHCrLjpBinTrOr561I5orTuYZyrzbV3sivnKOu3DdzX6IZSSyQCd1w" alt="Velvet Routes Holidays" class="h-12 w-12 rounded-full object-cover border-2 border-gold-accent" data-stitch-original-src="e48aa1a390e1a77f===../../uploads/logo-vr-updated-1-1-d65e1d.png">
+          <div class="flex flex-col">
+            <span class="font-headline font-bold text-headline-md text-light-primary leading-none tracking-tight" data-design-text-token="headline-md">Velvet Routes</span>
+            <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-secondary uppercase tracking-widest mt-0.5" data-design-text-token="label-sm">
+              <span class="w-3 h-px bg-gold-accent" aria-hidden="true"></span>
+              Holidays
+              <span class="w-3 h-px bg-gold-accent" aria-hidden="true"></span>
+            </span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-8">
+          <a href="../homepage/Homepage.html" class="py-2 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-primary font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">Home</a>
+          <a href="../tour-packages/TourPackages.html" aria-current="page" class="py-2 border-b-2 border-light-primary text-light-primary font-label text-label-lg" data-design-text-token="label-lg">Tour Packages</a>
+          <a href="../flight-hotel-booking/FlightHotelBooking.html" class="py-2 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-primary font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">Flights &amp; Hotels</a>
+          <a href="../visa-passport/VisaPassportHub.html" class="py-2 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-primary font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">Visa &amp; Passport</a>
+        </nav>
+
+        <div class="flex items-center gap-3 shrink-0">
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="openCustomiser(&#39;Bespoke Itinerary&#39;)" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">support_agent</span>
+            <span data-design-text-token="label-lg">Talk to an Advisor</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-[1280px] mx-auto px-8 py-12 w-full flex flex-col gap-10">
+
+      <!-- Page Header + Audience Filter Tabs -->
+      <section class="flex flex-col gap-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="flex flex-col gap-2 max-w-2xl">
+            <h1 class="font-display text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">Customised Tour Packages</h1>
+            <p class="text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Every itinerary is a starting blueprint—adjust hotel tiers, kid-friendly activities, private transfers, or travel dates with zero planning friction.
+            </p>
+          </div>
+          <button type="button" onclick="openCustomiser(&#39;Build From Scratch&#39;)" class="self-start md:self-auto px-5 py-3 rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+            <span data-design-text-token="label-lg">Build Trip From Scratch</span>
+          </button>
+        </div>
+
+        <!-- COMPONENT: tabs-horizontal -->
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex flex-wrap items-center justify-between gap-4 border-b border-light-outline-variant pb-1">
+          <div role="tablist" aria-label="Traveler collections" class="flex flex-wrap items-center gap-6">
+            <button role="tab" type="button" aria-selected="true" onclick="filterPackages(&#39;all&#39;, this)" class="pkg-tab pb-3 border-b-2 border-light-primary text-light-primary font-label text-label-lg">
+              <span data-design-text-token="label-lg">All Packages (17)</span>
+            </button>
+            <button role="tab" type="button" aria-selected="false" onclick="filterPackages(&#39;family&#39;, this)" class="pkg-tab pb-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg">
+              <span data-design-text-token="label-lg">Family Holidays</span>
+            </button>
+            <button role="tab" type="button" aria-selected="false" onclick="filterPackages(&#39;enthusiast&#39;, this)" class="pkg-tab pb-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg">
+              <span data-design-text-token="label-lg">Travel Enthusiasts</span>
+            </button>
+          </div>
+          <span class="text-body-sm text-light-on-surface-variant pb-2" data-design-text-token="body-sm">Flights &amp; visa assistance optional on every route</span>
+        </div>
+      </section>
+
+      <!-- Package Grid (12 Packages) -->
+      <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+        <!-- 1. Kerala 5N/6D -->
+        <article data-category="family" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="pkg-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="relative h-52 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD3WBhl7VJz6525Ekk89bYFsibyFCUrvpuJeSoL-BP6OGONvNOOb5OxWB64fN_l9--4OviRy7J_DhMmqUmmGNgp6UyvBbRZH5opEhljqUai3k-g9LB0eIcvm0agKhlqYKFI-eQqxIi0298D8eEzOnjzAAVLLgw2EhN_T7fgARY56uCmj60lRDOY0De0hY-zRPCWI7nkTLBAt7ReMlEYxoLOhr90HAZQ9FF4lEPeeVNwPyTa_Q" alt="Kerala backwaters wooden houseboat" class="w-full h-full object-cover" data-stitch-original-src="4017333e7551350c===../../images/pkg_kerala.jpg">
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Family Favorite</span>
+            </div>
+            <div class="p-5 flex flex-col gap-2.5">
+              <div class="flex items-center justify-between text-body-sm text-light-on-surface-variant tabular-nums">
+                <span data-design-text-token="body-sm">5 Nights / 6 Days</span>
+                <span data-design-text-token="body-sm">Munnar · Alleppey · Kochi</span>
+              </div>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Kerala Backwaters</h2>
+              <p class="text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Private houseboat cruise, misty Munnar tea estates, and kid-friendly wildlife sanctuary visits.</p>
+            </div>
+          </div>
+          <footer class="px-5 py-4 border-t border-light-outline-variant flex items-center justify-between gap-3">
+            <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">5N / 6D · Custom</span>
+            <button type="button" onclick="openCustomiser(&#39;Kerala (5N / 6D)&#39;)" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">
+              <span data-design-text-token="label-md">Customise</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- 2. Rajasthan 6N/7D -->
+        <article data-category="family" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="pkg-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="relative h-52 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBwbu4bbggVRIZnJxj-vEl6F8YSJxuYnWZPSc94NWhHMrLvzKeJL8Trut-6Z0ZdUZLtxQ9MuSsMG1iREM5y7m0Wgi17fbpvt74YxvpTfL_NsMFeKUFY1HW8GBWtt8gp-omN5vLgasGZ_4w3VZ7PyzgKAczeB5kok0UGXvM3d9U9R2821ycL3tmJJUR2w3HYo3ZZ0lAWsH_P9ZDWfupl8cI3tLS-r5RP323bH3Y3gnZ83cy_92B3jg" alt="Rajasthan heritage palace overlooking lake" class="w-full h-full object-cover" data-stitch-original-src="be90ff65168a70ef===../../images/pkg_rajasthan.jpg">
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Royal Heritage</span>
+            </div>
+            <div class="p-5 flex flex-col gap-2.5">
+              <div class="flex items-center justify-between text-body-sm text-light-on-surface-variant tabular-nums">
+                <span data-design-text-token="body-sm">6 Nights / 7 Days</span>
+                <span data-design-text-token="body-sm">Jaipur · Jodhpur · Udaipur</span>
+              </div>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Rajasthan Palaces</h2>
+              <p class="text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Heritage haveli stays, Amber Fort private tour, Lake Pichola boat ride, and desert folk dinner.</p>
+            </div>
+          </div>
+          <footer class="px-5 py-4 border-t border-light-outline-variant flex items-center justify-between gap-3">
+            <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">6N / 7D · Custom</span>
+            <button type="button" onclick="openCustomiser(&#39;Rajasthan (6N / 7D)&#39;)" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">
+              <span data-design-text-token="label-md">Customise</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- 3. Europe 10N/11D -->
+        <article data-category="family" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="pkg-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="relative h-52 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCSqVucpPTSE0_FVgj2C8hRUMtUAxi8lXsa_OMQLYsoRRNf2aERSVepbR92A3R7A5ok6askbQ2ab2vnQ-xw-p3gBt5IvC_pRpRX2S6s4sWPZmZTZuTuPCsA18HwD8UUJo-sW5Sq-RrLJ1DSezyPjBgEa0n3WYWgfu_nLPj33CZD72zpEdrsSvT_E13x-6DRDeXQLfQBR257QKeAH0kan5_VKe80E7MARriZzVt6G4fX3jrCY8X4kQ4" alt="Scenic European alpine train" class="w-full h-full object-cover" data-stitch-original-src="6b91639ebf85ba0c===../../images/pkg_swiss_alps.jpg">
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Schengen Ready</span>
+            </div>
+            <div class="p-5 flex flex-col gap-2.5">
+              <div class="flex items-center justify-between text-body-sm text-light-on-surface-variant tabular-nums">
+                <span data-design-text-token="body-sm">10 Nights / 11 Days</span>
+                <span data-design-text-token="body-sm">Paris · Swiss · Italy</span>
+              </div>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Grand Europe</h2>
+              <p class="text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">High-speed rail across Paris, Lucerne, Venice &amp; Rome with family suites and Schengen visa filing.</p>
+            </div>
+          </div>
+          <footer class="px-5 py-4 border-t border-light-outline-variant flex items-center justify-between gap-3">
+            <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">10N / 11D · Custom</span>
+            <button type="button" onclick="openCustomiser(&#39;Europe (10N / 11D)&#39;)" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">
+              <span data-design-text-token="label-md">Customise</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- 4. Egypt 7N/8D -->
+        <article data-category="enthusiast" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="pkg-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="relative h-52 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA0O71bGaJhZADFvbR8Qdca4RKFntPgktWDbzSntvzbkdhWKBmpdbqPomlDeBIjw4SQi923t53uJrwe5L8zFt9FtcENYJOWDgSOmj5M2zaSQVG4d1xwzTyT8vGUvNUGqiC7P0Y4bifJ4mGzfWTGSa_zeDtMe0S3_I2KKswGI4P7MILHvTchMxcT8Bce7YmK48tep2Va2rqkGb7wfrejYg7n6Ed4MAUnFJ_ngrOijq-mqTeZ" alt="Nile felucca sailboat in Egypt" class="w-full h-full object-cover" data-stitch-original-src="ef040e7ccd1cc6fb===../../images/pkg_egypt.jpg">
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">Travel Enthusiast</span>
+            </div>
+            <div class="p-5 flex flex-col gap-2.5">
+              <div class="flex items-center justify-between text-body-sm text-light-on-surface-variant tabular-nums">
+                <span data-design-text-token="body-sm">7 Nights / 8 Days</span>
+                <span data-design-text-token="body-sm">Cairo · Luxor · Aswan</span>
+              </div>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Egypt &amp; Nile Cruise</h2>
+              <p class="text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Giza Pyramids with Egyptologist guide, 4-night deluxe Nile cruise, and Abu Simbel excursion.</p>
+            </div>
+          </div>
+          <footer class="px-5 py-4 border-t border-light-outline-variant flex items-center justify-between gap-3">
+            <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">7N / 8D · Custom</span>
+            <button type="button" onclick="openCustomiser(&#39;Egypt (7N / 8D)&#39;)" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">
+              <span data-design-text-token="label-md">Customise</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- 5. Japan 10N/8D -->
+        <article data-category="enthusiast" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="pkg-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="relative h-52 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA5jOd34XZfB7h7zH2-WwLAuj1nYlvRa96xto1xdm5I_daRBT0IsYvhalnXn9QxHF4Txa3zUwMCrTDaoTtHY0d7oOSnpH7uT27GDVKJIXa7cW_mpZaHXTDIx1r9pRO9-bDSHIz1l6oD8OhFYcCIxR_MT5uimYqitr9xl_xZf06hAK0dOjrkazS7dXb8rAXMTeRchxgcDhqin_yue0ldimrCG7fbVdlTKsybDn4-KX7dj435Cv8pPsXvSFNl" alt="Kyoto historic wooden street at dusk" class="w-full h-full object-cover" data-stitch-original-src="580fbc8525f07466===../../images/pkg_kyoto_culture.jpg">
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">Travel Enthusiast</span>
+            </div>
+            <div class="p-5 flex flex-col gap-2.5">
+              <div class="flex items-center justify-between text-body-sm text-light-on-surface-variant tabular-nums">
+                <span data-design-text-token="body-sm">10 Nights / 8 Days</span>
+                <span data-design-text-token="body-sm">Tokyo · Kyoto · Hakone</span>
+              </div>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Japan Heritage &amp; Rail</h2>
+              <p class="text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Shinkansen bullet train passes, Gion tea ceremony, Mount Fuji views, and Japan e-Visa support.</p>
+            </div>
+          </div>
+          <footer class="px-5 py-4 border-t border-light-outline-variant flex items-center justify-between gap-3">
+            <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">10N / 8D · Custom</span>
+            <button type="button" onclick="openCustomiser(&#39;Japan (10N / 8D)&#39;)" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">
+              <span data-design-text-token="label-md">Customise</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- 6. Bali 6N/7D -->
+        <article data-category="family" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="pkg-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="relative h-52 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBAgg-5lgSFso3kOHRTW9V32b_aB3Wm411ppB4pnr8ykyEhgU5CQjjX5qmJYMyh0brbZ74YbaR2Mv38Gdy4iu9lM39haHD_Jc4NvzR_DbiwhFKCsiy_1fz9mQ5FGgppgYPFjsImfjmkdczePnLX6mpiRYyq4B6LEKO36Hces1M-ep1NJj770uzkyWwRM1G0m0xO82JsjWwyLnsKRNwa34ipd6tX-4wJtZzQ6b1jKXNdGcoZzDMq3jc" alt="Bali private family pool villa" class="w-full h-full object-cover" data-stitch-original-src="b16d4c71b4c1e382===../../images/pkg_bali_villa.jpg">
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Multi-Gen Retreat</span>
+            </div>
+            <div class="p-5 flex flex-col gap-2.5">
+              <div class="flex items-center justify-between text-body-sm text-light-on-surface-variant tabular-nums">
+                <span data-design-text-token="body-sm">6 Nights / 7 Days</span>
+                <span data-design-text-token="body-sm">Ubud · Nusa Dua</span>
+              </div>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Bali Private Villa</h2>
+              <p class="text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Two-bedroom pool villas, dedicated chauffeur, Nusa Penida island day trip, and sunset dinners.</p>
+            </div>
+          </div>
+          <footer class="px-5 py-4 border-t border-light-outline-variant flex items-center justify-between gap-3">
+            <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">6N / 7D · Custom</span>
+            <button type="button" onclick="openCustomiser(&#39;Bali (6N / 7D)&#39;)" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">
+              <span data-design-text-token="label-md">Customise</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- 7. Vietnam 8N/9D -->
+        <article data-category="enthusiast" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="pkg-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="relative h-52 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDs_I_x9YqIqzutxlXp2_jY6HNDVTwRE3lT-MOCHpjuNy608bb_C9xPlPqSA8WalA35h9JEh0nQER1d_adyNxHA5nFsZUyoWi0bykHPTwEsMQAISvKl6JExWRWMICIRyf4RLbC-fFtshB79VryFGsT_8s7EjKHrImP4Ri7kEa4L6ciKjRlqrF-nI3WqN-BF5eprnd0ACuX2o4YTl8h8qhUk6lfP1IqcAcgxnAa-Bku9Gf0NRQ" alt="Ha Long Bay limestone karsts in Vietnam" class="w-full h-full object-cover" data-stitch-original-src="d8d9a01fc493f641===../../images/pkg_vietnam.jpg">
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">Travel Enthusiast</span>
+            </div>
+            <div class="p-5 flex flex-col gap-2.5">
+              <div class="flex items-center justify-between text-body-sm text-light-on-surface-variant tabular-nums">
+                <span data-design-text-token="body-sm">8 Nights / 9 Days</span>
+                <span data-design-text-token="body-sm">Hanoi · Da Nang · Ho Chi Minh</span>
+              </div>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Vietnam North to South</h2>
+              <p class="text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Overnight Ha Long Bay cruise, Hoi An lantern town, Ba Na Hills, and Mekong Delta boat tour.</p>
+            </div>
+          </div>
+          <footer class="px-5 py-4 border-t border-light-outline-variant flex items-center justify-between gap-3">
+            <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">8N / 9D · Custom</span>
+            <button type="button" onclick="openCustomiser(&#39;Vietnam (8N / 9D)&#39;)" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">
+              <span data-design-text-token="label-md">Customise</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- 8. Singapore 5N/6D -->
+        <article data-category="family" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="pkg-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="relative h-52 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCRHnZ7-5jVWeTvjq7Sg2zOb5vco97UmMuKgNQT3DXccTuxBnDHij0OFBU2R6GTD6zo_IRDIWNakFPt0F8BeYspobknNAz8PMx3a49ys-BgsbsZDzFN0VtxgZzQ0rMIydk4nLaq8LGRQzMZneZcpuymEYgQOrf-K2-erTyAfq1Q2ZiCpryncNec-HaZn3mjc7nr0jKbrPjaKXNORMLH-EWcD4FXDsHXWtWraM71k1XXMokngN7d6A" alt="Singapore Marina Bay waterfront at twilight" class="w-full h-full object-cover" data-stitch-original-src="d09411ab1ec5fcbb===../../images/pkg_singapore.jpg">
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Family Favorite</span>
+            </div>
+            <div class="p-5 flex flex-col gap-2.5">
+              <div class="flex items-center justify-between text-body-sm text-light-on-surface-variant tabular-nums">
+                <span data-design-text-token="body-sm">5 Nights / 6 Days</span>
+                <span data-design-text-token="body-sm">Marina Bay · Sentosa</span>
+              </div>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Singapore City &amp; Sentosa</h2>
+              <p class="text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Universal Studios, Gardens by the Bay, Night Safari, and seamless Singapore visa processing.</p>
+            </div>
+          </div>
+          <footer class="px-5 py-4 border-t border-light-outline-variant flex items-center justify-between gap-3">
+            <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">5N / 6D · Custom</span>
+            <button type="button" onclick="openCustomiser(&#39;Singapore (5N / 6D)&#39;)" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">
+              <span data-design-text-token="label-md">Customise</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- 9. Malaysia 4N/5D -->
+        <article data-category="family" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="pkg-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="relative h-52 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBTT0djpDeshGdM0DydT5G1yD5MFrGJvNpwRCJQUso3-RimlUq8uFKfmykQnSQsst-8DgOAn68S2vl9jSHxlMD7b6A-5j8iaMbmPUlNtYz6xRLZW-ql4m8x1gU7DY8GDQ8onRdMuPWSUpTXLFGA4GXLdRVl0m8nmE8A0VBEzp6IuDGMzyK5D805NoDFoZsySQMpe9eq2tRYPOTIY-yiolOmeQZrLsn2dRk6SP8jOIkiYKVwb4ZW" alt="Kuala Lumpur skyline and gardens" class="w-full h-full object-cover" data-stitch-original-src="cc7038335f267928===../../images/pkg_malaysia.jpg">
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Easy Getaway</span>
+            </div>
+            <div class="p-5 flex flex-col gap-2.5">
+              <div class="flex items-center justify-between text-body-sm text-light-on-surface-variant tabular-nums">
+                <span data-design-text-token="body-sm">4 Nights / 5 Days</span>
+                <span data-design-text-token="body-sm">Kuala Lumpur · Genting</span>
+              </div>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Malaysia Highlights</h2>
+              <p class="text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Petronas Twin Towers, Batu Caves, Genting Highlands cable car, and family theme park access.</p>
+            </div>
+          </div>
+          <footer class="px-5 py-4 border-t border-light-outline-variant flex items-center justify-between gap-3">
+            <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">4N / 5D · Custom</span>
+            <button type="button" onclick="openCustomiser(&#39;Malaysia (4N / 5D)&#39;)" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">
+              <span data-design-text-token="label-md">Customise</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- 10. Golden Triangle -->
+        <article data-category="family" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="pkg-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="relative h-52 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB5CxNFLAG1Qt8yxZDwa5bQUmia3xCNalsgcBKf3KeBuWPE3jQfXvQaGA6_eXYaqawyqwopz5Q38Jiuxd42nyBiCuR2NoCtp5nYOLGkIxgGut8uEQLol4Iqo-xAewXrlPYmhsfuut9uwWlRemk_pSGd_cWiYu82bhHOEH4sD3bm4KdEnfaHULXX23fXrAzxJGrWb6RCkCTLkvW8O-hIWxt_srx98HVdaYO26ySNviqqWUXsmnMOnMGkOrXGHs0" alt="Taj Mahal in Agra at sunrise" class="w-full h-full object-cover" data-stitch-original-src="e863388dc8d440e7===../../images/pkg_golden_triangle.jpg">
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Classic Circuit</span>
+            </div>
+            <div class="p-5 flex flex-col gap-2.5">
+              <div class="flex items-center justify-between text-body-sm text-light-on-surface-variant tabular-nums">
+                <span data-design-text-token="body-sm">5 Nights / 6 Days</span>
+                <span data-design-text-token="body-sm">Delhi · Agra · Jaipur</span>
+              </div>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Golden Triangle</h2>
+              <p class="text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Sunrise Taj Mahal visit, Old Delhi heritage walk, Pink City bazaars, and private chauffeur.</p>
+            </div>
+          </div>
+          <footer class="px-5 py-4 border-t border-light-outline-variant flex items-center justify-between gap-3">
+            <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">5N / 6D · Custom</span>
+            <button type="button" onclick="openCustomiser(&#39;Golden Triangle&#39;)" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">
+              <span data-design-text-token="label-md">Customise</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- 11. Azerbaijan 5N/6D -->
+        <article data-category="enthusiast" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="pkg-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="relative h-52 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAJ_ZfZisoAAi-HFCPufvc_aQHpHdfi9ScVz9copPCMnQp_71oafjnKMeQelcSStsPcklpzSC3NbmWAwdfLwXMOIqiN_mapGqHkXV_sUFEhcLu8AhN679silO09wW-mmRIPQnseDo96ATEyW1mS5--tyNo5iKkNEMqoVeCiKfnqEfrIIKvyjIlAIIpqrszP5HNOBj4IBkcWlJXsSDz06Llt88Pl0HejEl1idRwGuG3GJAfp-ywL7Pk" alt="Baku Azerbaijan Old City and skyline" class="w-full h-full object-cover" data-stitch-original-src="59098ab1e35f8341===../../images/pkg_azerbaijan.jpg">
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">Caucasus Explorer</span>
+            </div>
+            <div class="p-5 flex flex-col gap-2.5">
+              <div class="flex items-center justify-between text-body-sm text-light-on-surface-variant tabular-nums">
+                <span data-design-text-token="body-sm">5 Nights / 6 Days</span>
+                <span data-design-text-token="body-sm">Baku · Gabala · Shahdag</span>
+              </div>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Azerbaijan Discovery</h2>
+              <p class="text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Baku Old City, Gobustan mud volcanoes, Gabala mountain cable cars, and ASAN e-Visa.</p>
+            </div>
+          </div>
+          <footer class="px-5 py-4 border-t border-light-outline-variant flex items-center justify-between gap-3">
+            <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">5N / 6D · Custom</span>
+            <button type="button" onclick="openCustomiser(&#39;Azerbaijan (5N / 6D)&#39;)" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">
+              <span data-design-text-token="label-md">Customise</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- 12. Uzbekistan 5N/6D -->
+        <article data-category="enthusiast" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="pkg-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="relative h-52 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBbz9jmiJIycAnc7dCpjE1gUC9DD387GAjhPOP5_hNgQaO9bpesl24lq64ovjDplJT1Y7Z2hEquyY0xtUmXwfj4k5a71XR-NslKhO69aTt2BdZHYD3LysS51mQrMlSAcCMI1PvS8M4Al0eT1tHWfz2Q7snNR_hgxK1P9hE4QSotG3ZI1JYae1HuvHaoER_1RXW7oeSdVXy6hUZYMu9z2z5N_SeZTnlhNtKVZhhhyN_Hk7isY1IH-TQ" alt="Registan Square turquoise domes in Samarkand" class="w-full h-full object-cover" data-stitch-original-src="cf5e85676c087d1a===../../images/pkg_uzbekistan.jpg">
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">Silk Road</span>
+            </div>
+            <div class="p-5 flex flex-col gap-2.5">
+              <div class="flex items-center justify-between text-body-sm text-light-on-surface-variant tabular-nums">
+                <span data-design-text-token="body-sm">5 Nights / 6 Days</span>
+                <span data-design-text-token="body-sm">Tashkent · Samarkand · Bukhara</span>
+              </div>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Uzbekistan Silk Road</h2>
+              <p class="text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Afrosiyob high-speed train, Samarkand Registan Square, Bukhara bazaars, and e-Visa filing.</p>
+            </div>
+          </div>
+          <footer class="px-5 py-4 border-t border-light-outline-variant flex items-center justify-between gap-3">
+            <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">5N / 6D · Custom</span>
+            <button type="button" onclick="openCustomiser(&#39;Uzbekistan (5N / 6D)&#39;)" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">
+              <span data-design-text-token="label-md">Customise</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- 13. Thailand 4N/5D -->
+        <article data-category="family" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="pkg-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="relative h-52 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBFQF7iRCa36MnmmsexSry9adNw-ibSHxIRBlUBG_0L2Ob5_tXd6bPV7l--GNkP2CUpSfE16PhlH0dtDH3k-Cs70fYWmVq5heWMAfdQkN-iQ_iMjgzB1PTRKieVBZSt1QNiiucb6A7nwUw4p_XGEwW_k5c6PBisvCBN3o42L-b_icaXlvG-JoMB-OpIUsg1yr0hCUBrQRmq22rYwOEZOMC26s6NeTUbsn4ANkq4uXMJLSWR30YU" alt="Bangkok Grand Palace and Chao Phraya riverfront" class="w-full h-full object-cover" data-stitch-original-src="401425c9446e209e===../../images/pkg_thailand.jpg">
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Family Favorite</span>
+            </div>
+            <div class="p-5 flex flex-col gap-2.5">
+              <div class="flex items-center justify-between text-body-sm text-light-on-surface-variant tabular-nums">
+                <span data-design-text-token="body-sm">4 Nights / 5 Days</span>
+                <span data-design-text-token="body-sm">Bangkok · Pattaya</span>
+              </div>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Thailand Classics</h2>
+              <p class="text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Coral Island speedboat tour, Safari World &amp; Marine Park, Chao Phraya dinner cruise, and temple walks.</p>
+            </div>
+          </div>
+          <footer class="px-5 py-4 border-t border-light-outline-variant flex items-center justify-between gap-3">
+            <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">4N / 5D · Custom</span>
+            <button type="button" onclick="openCustomiser(&#39;Thailand (4N / 5D)&#39;)" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">
+              <span data-design-text-token="label-md">Customise</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- 14. Phuket & Krabi 5N/6D -->
+        <article data-category="enthusiast" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="pkg-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="relative h-52 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBEjxALHrlVGUGVLooLOgjufh-ULFaTIVNDiP9BgJzh7kCjF0w-EQbPb-g9G3tNa-wvKOHkyDBHpZGe-glLewg5P7aLpj4YiG-BPYTR2V_xI_QQc4tOyHV4DZ9_zO8sou0ZxWmsjfTaK1BB6NAp5_c3MSgTI9GBVGW4jW9ewoaFRbD44MLXKnn4zIvcT9GIXR1INdGsPHKDnFElzwslHuLQSUu4ZemLDNwIeGlRpR-qycs1DETR-vSxbe0" alt="Turquoise lagoon and limestone cliffs in Krabi and Phuket" class="w-full h-full object-cover" data-stitch-original-src="9d6340a7d9eed7ee===../../images/pkg_phuket_krabi.jpg">
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">Island Escape</span>
+            </div>
+            <div class="p-5 flex flex-col gap-2.5">
+              <div class="flex items-center justify-between text-body-sm text-light-on-surface-variant tabular-nums">
+                <span data-design-text-token="body-sm">5 Nights / 6 Days</span>
+                <span data-design-text-token="body-sm">Phuket · Phi Phi · Krabi</span>
+              </div>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Phuket &amp; Krabi</h2>
+              <p class="text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Phi Phi &amp; Four Islands longtail cruise, Railay Beach cliffs, Old Phuket Town, and beachfront resorts.</p>
+            </div>
+          </div>
+          <footer class="px-5 py-4 border-t border-light-outline-variant flex items-center justify-between gap-3">
+            <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">5N / 6D · Custom</span>
+            <button type="button" onclick="openCustomiser(&#39;Phuket &amp; Krabi (5N / 6D)&#39;)" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">
+              <span data-design-text-token="label-md">Customise</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- 15. Turkey 6N/7D -->
+        <article data-category="family" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="pkg-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="relative h-52 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCB1P96Jx5NHcrpyZrLwJ1Eo_OXZFu-h7HwCC5aV4avXNg516JAzJKJJ8KCQXZRgXCGUoTBHgpH9TIUGJL76H3s5QbXN_CJWx15JAqCITLKu7XaP8gWrjgn5dsR7b-EP7QHS8DLytlo65uaxGq4Ia-V556gIv9cmY5bphqT_WVWmr6_hF_8K8J3mqI3U5VKl4odJlNz7rNj797vnWvbDxW3t97ZmNh2B_QvXBFYc50YS7yz" alt="Hot air balloons at sunrise over Cappadocia, Turkey" class="w-full h-full object-cover" data-stitch-original-src="b72b510fccaf7504===../../images/pkg_turkey.jpg">
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Iconic Horizon</span>
+            </div>
+            <div class="p-5 flex flex-col gap-2.5">
+              <div class="flex items-center justify-between text-body-sm text-light-on-surface-variant tabular-nums">
+                <span data-design-text-token="body-sm">6 Nights / 7 Days</span>
+                <span data-design-text-token="body-sm">Istanbul · Cappadocia · Pamukkale</span>
+              </div>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Turkey Wonders</h2>
+              <p class="text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Bosphorus cruise, Hagia Sophia &amp; Grand Bazaar, Cappadocia cave suites, and sunrise balloon views.</p>
+            </div>
+          </div>
+          <footer class="px-5 py-4 border-t border-light-outline-variant flex items-center justify-between gap-3">
+            <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">6N / 7D · Custom</span>
+            <button type="button" onclick="openCustomiser(&#39;Turkey (6N / 7D)&#39;)" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">
+              <span data-design-text-token="label-md">Customise</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- 16. Montenegro 6N/7D -->
+        <article data-category="enthusiast" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="pkg-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="relative h-52 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAYhuwq6el5adLTMvY7uiSwMjA0Zfi_qtwOGoslqe_jSOfsZiGcO4ZKoWcLzu70CzjqYpxDqggN6Hn005deoH1si5HVYzLEamqNS2nMrsxQzPhOIsINP3E3tXB_YnyCFwewxAG8kedW_VI4EF86EUQI4OSW-OdpB5e-leq-MBhQjAUBLWTGxKsas4jKjMwOMII20yEZWCO7Ik3wafo0yLOGk8HG_Vpr9DxSUbkJB2BV3VxU" alt="Kotor Bay fjord and historic stone town in Montenegro" class="w-full h-full object-cover" data-stitch-original-src="584e0b095c8840c3===../../images/pkg_montenegro.jpg">
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">Adriatic Gem</span>
+            </div>
+            <div class="p-5 flex flex-col gap-2.5">
+              <div class="flex items-center justify-between text-body-sm text-light-on-surface-variant tabular-nums">
+                <span data-design-text-token="body-sm">6 Nights / 7 Days</span>
+                <span data-design-text-token="body-sm">Kotor · Budva · Durmitor</span>
+              </div>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Montenegro Coast</h2>
+              <p class="text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Bay of Kotor boat tour, Budva Old Town, Lovćen mountain views, and Black Lake alpine walks.</p>
+            </div>
+          </div>
+          <footer class="px-5 py-4 border-t border-light-outline-variant flex items-center justify-between gap-3">
+            <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">6N / 7D · Custom</span>
+            <button type="button" onclick="openCustomiser(&#39;Montenegro (6N / 7D)&#39;)" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">
+              <span data-design-text-token="label-md">Customise</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- 17. Morocco 6N/7D -->
+        <article data-category="enthusiast" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="pkg-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="relative h-52 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBaGnm1_5k1at82DvoGuYn_uZDzwvv3PqxdDi3Axph3tNkstDuj-57ETPEVEU_S12BC_0sgHQCSPrObscSwRk-LjmN80qazBFZPe1gnrTRcFESgSYrS4nAEry7XrMYTy3-vDZxwoGO3TgmeRpinPlvSJWzTAqywuM_alrhRQHpWMOXzWdZJY_E0FBGs_Glrled7sHMerDl9en4pinjgHA4uQVcFRwTPQ1_SCCzZQqPBpp0ZeQM" alt="Historic riad courtyard and Atlas Mountains in Marrakech, Morocco" class="w-full h-full object-cover" data-stitch-original-src="4adbf6fbd8efd969===../../images/pkg_morocco.jpg">
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Imperial Cities</span>
+            </div>
+            <div class="p-5 flex flex-col gap-2.5">
+              <div class="flex items-center justify-between text-body-sm text-light-on-surface-variant tabular-nums">
+                <span data-design-text-token="body-sm">6 Nights / 7 Days</span>
+                <span data-design-text-token="body-sm">Marrakech · Fes · Sahara</span>
+              </div>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Morocco Explorer</h2>
+              <p class="text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Marrakech souks &amp; boutique riads, Chefchaouen blue alleys, Atlas passes, and luxury desert camp.</p>
+            </div>
+          </div>
+          <footer class="px-5 py-4 border-t border-light-outline-variant flex items-center justify-between gap-3">
+            <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">6N / 7D · Custom</span>
+            <button type="button" onclick="openCustomiser(&#39;Morocco (6N / 7D)&#39;)" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">
+              <span data-design-text-token="label-md">Customise</span>
+            </button>
+          </footer>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-light-surface-container-low border-t border-light-outline-variant mt-auto">
+      <div class="max-w-[1280px] mx-auto px-8 py-12 grid grid-cols-1 md:grid-cols-12 gap-8">
+        <div class="md:col-span-4 flex flex-col gap-3">
+          <div class="flex items-center gap-3">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrASgm7F6bMRkLkdHpy67t9YEjA7A5KC6m2JdWiZ4Kn9hE9kDhYfiVtRKcJXJU1ynmX0JJ7oYiMaFvYZVHzqKORvWqzevT06ABi9Fq9iQaZJnRjn3UCQ3oku1en1Vk5z_h1xJlUNZmA7Mul3aMX1py0LY-uPMXXBYLS8wkxpR49yw6YTIodbanHp3z31rgPQTgz-RHCrLjpBinTrOr561I5orTuYZyrzbV3sivnKOu3DdzX6IZSSyQCd1w" alt="Velvet Routes Holidays" class="h-10 w-10 rounded-full object-cover border-2 border-gold-accent" data-stitch-original-src="e48aa1a390e1a77f===../../uploads/logo-vr-updated-1-1-d65e1d.png">
+            <div class="flex flex-col">
+              <span class="font-headline font-bold text-headline-md text-light-primary leading-none tracking-tight" data-design-text-token="headline-md">Velvet Routes</span>
+              <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-secondary uppercase tracking-widest mt-0.5" data-design-text-token="label-sm">
+                <span class="w-3 h-px bg-gold-accent" aria-hidden="true"></span>
+                Holidays
+                <span class="w-3 h-px bg-gold-accent" aria-hidden="true"></span>
+              </span>
+            </div>
+          </div>
+          <p class="text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+            Where every travel starts with trust. Bespoke family holidays, enthusiast expeditions, flight &amp; hotel bookings, and complete visa &amp; passport concierge.
+          </p>
+        </div>
+        <div class="md:col-span-3 flex flex-col gap-2">
+          <h4 class="font-label text-label-md text-light-on-surface uppercase tracking-wider" data-design-text-token="label-md">Travel Services</h4>
+          <a href="../tour-packages/TourPackages.html" class="text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Customised Tour Packages</a>
+          <a href="../flight-hotel-booking/FlightHotelBooking.html" class="text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Flight &amp; Hotel Booking</a>
+          <a href="../visa-passport/VisaPassportHub.html" class="text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">All Visa Services</a>
+          <a href="../visa-passport/VisaPassportHub.html" class="text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Passport Appointments</a>
+        </div>
+        <div class="md:col-span-5 flex flex-col gap-2">
+          <h4 class="font-label text-label-md text-light-on-surface uppercase tracking-wider" data-design-text-token="label-md">Concierge Desk</h4>
+          <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">2C, Sreekrishnapadam, Sastha Road, Thiruvambady, Thrissur, Kerala</p>
+          <p class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">reservations@velvetrouteholidays.com · +918301814424</p>
+          <p class="text-body-sm text-light-on-surface-variant flex items-center gap-1.5" data-design-text-token="body-sm">
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">photo_camera</span>
+            <span>Instagram: @vr_velvetroutes</span>
+          </p>
+          <a href="https://wa.me/918301814424?text=Hello%20Velvet%20Routes%20Holidays%2C%20I%20would%20like%20to%20enquire%20about%20a%20tour%20package." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-body-sm font-label text-success hover:underline self-start" data-design-text-token="body-sm">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span>WhatsApp Concierge: +918301814424</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp Quick-Chat Button -->
+    <a href="https://wa.me/918301814424?text=Hello%20Velvet%20Routes%20Holidays%2C%20I%20would%20like%20to%20customise%20a%20tour%20package." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp with Velvet Routes Holidays" class="fixed bottom-6 right-6 z-40 inline-flex items-center gap-2 px-5 py-3 rounded-full bg-success text-light-on-primary font-label text-label-lg shadow-lg hover:opacity-95 transition-opacity duration-state-change">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+      <span data-design-text-token="label-lg">WhatsApp Us</span>
+    </a>
+
+    <!-- Package Customiser Modal -->
+    <div id="customiser-modal" class="hidden fixed inset-0 z-50 bg-light-scrim/60 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="customiser-title">
+      <div class="w-full max-w-xl rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-6 shadow-xl flex flex-col gap-5">
+        <div class="flex items-start justify-between gap-4">
+          <div>
+            <h3 id="customiser-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Customise Package</h3>
+            <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Tailor dates, hotel tier, and add-ons—send directly to our advisors on WhatsApp.</p>
+          </div>
+          <button type="button" aria-label="Close dialog" onclick="document.getElementById(&#39;customiser-modal&#39;).classList.add(&#39;hidden&#39;)" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <form onsubmit="event.preventDefault(); sendCustomiserWhatsApp();" class="flex flex-col gap-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Hotel tier</span>
+              <select id="customiser-hotel" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface">
+                <option>4-Star Family Boutique</option>
+                <option>5-Star Luxury Suites</option>
+                <option>Private Villa / Chalet</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Travelers</span>
+              <input id="customiser-travelers" type="text" value="2 Adults, 2 Children" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface">
+            </label>
+          </div>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Include flights &amp; visa concierge?</span>
+            <select id="customiser-addons" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface">
+              <option>Yes — Include round-trip flights &amp; visa filing</option>
+              <option>Flights only + land package</option>
+              <option>Land package only</option>
+            </select>
+          </label>
+          <div id="customiser-saved" class="hidden rounded p-3 bg-light-tertiary-container text-light-on-tertiary-container text-body-sm flex items-center justify-between gap-2" data-design-text-token="body-sm">
+            <span>Opening WhatsApp with your customised package details.</span>
+            <a id="customiser-wa-link" href="https://wa.me/918301814424" target="_blank" rel="noopener noreferrer" class="font-label underline shrink-0">Open Chat</a>
+          </div>
+          <div class="flex justify-end gap-3 pt-2">
+            <button type="button" onclick="document.getElementById(&#39;customiser-modal&#39;).classList.add(&#39;hidden&#39;)" class="px-4 py-2.5 rounded border border-light-outline-variant text-light-on-surface font-label text-label-lg">
+              <span data-design-text-token="label-lg">Close</span>
+            </button>
+            <button type="submit" class="inline-flex items-center gap-2 px-6 py-2.5 rounded bg-success text-light-on-primary font-label text-label-lg hover:opacity-95">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg">Send on WhatsApp</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function filterPackages(cat, btn) {
+      document.querySelectorAll('.pkg-tab').forEach(function (el) {
+        el.setAttribute('aria-selected', 'false');
+        el.classList.remove('border-light-primary', 'text-light-primary');
+        el.classList.add('border-transparent', 'text-light-on-surface-variant');
+      });
+      btn.setAttribute('aria-selected', 'true');
+      btn.classList.add('border-light-primary', 'text-light-primary');
+      btn.classList.remove('border-transparent', 'text-light-on-surface-variant');
+
+      document.querySelectorAll('.pkg-card').forEach(function (card) {
+        if (cat === 'all' || card.getAttribute('data-category') === cat) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    function openCustomiser(pkgName) {
+      document.getElementById('customiser-title').textContent = 'Customise: ' + pkgName;
+      document.getElementById('customiser-saved').classList.add('hidden');
+      document.getElementById('customiser-modal').classList.remove('hidden');
+    }
+
+    function sendCustomiserWhatsApp() {
+      var pkg = document.getElementById('customiser-title').textContent.replace('Customise: ', '');
+      var hotel = document.getElementById('customiser-hotel').value;
+      var travelers = document.getElementById('customiser-travelers').value.trim();
+      var addons = document.getElementById('customiser-addons').value;
+      var msg = 'Hello Velvet Routes Holidays, I would like to customise: ' + encodeURIComponent(pkg) + '%0AHotel Tier: ' + encodeURIComponent(hotel) + '%0ATravelers: ' + encodeURIComponent(travelers) + '%0AAdd-ons: ' + encodeURIComponent(addons);
+      var url = 'https://wa.me/918301814424?text=' + msg;
+      document.getElementById('customiser-wa-link').href = url;
+      document.getElementById('customiser-saved').classList.remove('hidden');
+      window.open(url, '_blank', 'noopener,noreferrer');
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "Velvet Routes Holidays",
+  "description": "Curated family & enthusiast tour packages, flight and hotel bookings, and complete visa & passport concierge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

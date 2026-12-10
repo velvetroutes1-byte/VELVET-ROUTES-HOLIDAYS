@@ -1,0 +1,674 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Velvet Routes Holidays — Curated Family &amp; Enthusiast Travel</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3f34a576a94291db===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold-accent': '#C4983E',
+        'success': '#1E6B45',
+        'warning': '#9A5B00',
+        'light-primary': '#380732',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4F1D47',
+        'light-on-primary-container': '#FFECF6',
+        'light-secondary': '#7B5800',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EFBF61',
+        'light-on-secondary-container': '#261900',
+        'light-tertiary': '#0D1C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#1C3300',
+        'light-on-tertiary-container': '#DBFCB2',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F1',
+        'light-on-background': '#1E1B14',
+        'light-surface': '#FFF8F1',
+        'light-surface-dim': '#E1D9CD',
+        'light-surface-bright': '#FFF8F1',
+        'light-surface-container-lowest': '#FFFDF9',
+        'light-surface-container-low': '#F8F0E4',
+        'light-surface-container': '#F2E6D6',
+        'light-surface-container-high': '#ECE0CE',
+        'light-surface-container-highest': '#E5D8C2',
+        'light-on-surface': '#1E1B14',
+        'light-surface-variant': '#EFE2EE',
+        'light-on-surface-variant': '#4F434B',
+        'light-outline': '#81737B',
+        'light-outline-variant': '#DFD0BC',
+        'light-inverse-surface': '#343028',
+        'light-inverse-on-surface': '#F8F0E4',
+        'light-inverse-primary': '#F7B1E4',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#F7B1E4',
+        'dark-on-primary': '#4F1D47',
+        'dark-primary-container': '#4F1D47',
+        'dark-on-primary-container': '#FFECF6',
+        'dark-secondary': '#EFBF61',
+        'dark-on-secondary': '#412D00',
+        'dark-secondary-container': '#815D00',
+        'dark-on-secondary-container': '#FFDB9D',
+        'dark-tertiary': '#BACE98',
+        'dark-on-tertiary': '#26350E',
+        'dark-tertiary-container': '#132100',
+        'dark-on-tertiary-container': '#DBFCB2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#16130C',
+        'dark-on-background': '#E9E1D6',
+        'dark-surface': '#16130C',
+        'dark-surface-dim': '#16130C',
+        'dark-surface-bright': '#3D3931',
+        'dark-surface-container-lowest': '#110E08',
+        'dark-surface-container-low': '#1E1B14',
+        'dark-surface-container': '#221F18',
+        'dark-surface-container-high': '#2D2A22',
+        'dark-surface-container-highest': '#38342C',
+        'dark-on-surface': '#E9E1D6',
+        'dark-surface-variant': '#4F434B',
+        'dark-on-surface-variant': '#D3C2CB',
+        'dark-outline': '#9B8D95',
+        'dark-outline-variant': '#4F434B',
+        'dark-inverse-surface': '#E9E1D6',
+        'dark-inverse-on-surface': '#343028',
+        'dark-inverse-primary': '#844B78',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&amp;family=Poppins:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-8 h-20 flex items-center justify-between gap-6">
+        <a href="../homepage/Homepage.html" class="flex items-center gap-3 shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrASgm7F6bMRkLkdHpy67t9YEjA7A5KC6m2JdWiZ4Kn9hE9kDhYfiVtRKcJXJU1ynmX0JJ7oYiMaFvYZVHzqKORvWqzevT06ABi9Fq9iQaZJnRjn3UCQ3oku1en1Vk5z_h1xJlUNZmA7Mul3aMX1py0LY-uPMXXBYLS8wkxpR49yw6YTIodbanHp3z31rgPQTgz-RHCrLjpBinTrOr561I5orTuYZyrzbV3sivnKOu3DdzX6IZSSyQCd1w" alt="Velvet Routes Holidays" class="h-12 w-12 rounded-full object-cover border-2 border-gold-accent" data-stitch-original-src="e48aa1a390e1a77f===../../uploads/logo-vr-updated-1-1-d65e1d.png">
+          <div class="flex flex-col">
+            <span class="font-headline font-bold text-headline-md text-light-primary leading-none tracking-tight" data-design-text-token="headline-md">Velvet Routes</span>
+            <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-secondary uppercase tracking-widest mt-0.5" data-design-text-token="label-sm">
+              <span class="w-3 h-px bg-gold-accent" aria-hidden="true"></span>
+              Holidays
+              <span class="w-3 h-px bg-gold-accent" aria-hidden="true"></span>
+            </span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-8">
+          <a href="../homepage/Homepage.html" aria-current="page" class="py-2 border-b-2 border-light-primary text-light-primary font-label text-label-lg" data-design-text-token="label-lg">Home</a>
+          <a href="../tour-packages/TourPackages.html" class="py-2 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-primary font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">Tour Packages</a>
+          <a href="../flight-hotel-booking/FlightHotelBooking.html" class="py-2 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-primary font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">Flights &amp; Hotels</a>
+          <a href="../visa-passport/VisaPassportHub.html" class="py-2 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-primary font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">Visa &amp; Passport</a>
+        </nav>
+
+        <div class="flex items-center gap-3 shrink-0">
+          <!-- COMPONENT: button-with-icon -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="document.getElementById(&#39;quote-modal&#39;).classList.remove(&#39;hidden&#39;)" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">support_agent</span>
+            <span data-design-text-token="label-lg">Talk to an Advisor</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 flex flex-col gap-16 pb-16">
+
+      <!-- Hero Section with Unified Search Dock -->
+      <section class="relative">
+        <div class="relative h-[520px] w-full overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCHeDYAz-b3zbyhfdEG2zMbyDFZDWt_vxPpOXKIF35ZjBz5z9VqE-KzMtulDEQLYq7pGSBHd7mdaHxyaghFiVPy6E-HKciZ8CMPV7IQsHbVq6oAQDjji_AvEKm8xxxnw272CV_vriyaabOJ4jXdB1B3lM_sGjrhHzTBre84qx8Xi4vKr239CYH1MTYI3sAbHV5kTg5-Z5b7Rn-8x__CNU3SizTetyMbFAzCmkOM2X6aLCbzPGMlQYOL6P9CFQ" alt="Family overlooking the sunlit Amalfi coast at golden hour" class="w-full h-full object-cover" data-stitch-original-src="8c74f10dd1c55318===../../images/hero_amalfi_family.jpg">
+          <div class="absolute inset-0 bg-gradient-to-r from-light-scrim/80 via-light-scrim/55 to-light-scrim/20"></div>
+          <div class="absolute inset-0 max-w-[1280px] mx-auto px-8 flex flex-col justify-center gap-6">
+            <div class="max-w-2xl flex flex-col gap-4">
+              <!-- COMPONENT: badge-status -->
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="self-start inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+                <span data-design-text-token="label-sm">Where Every Travel Starts With Trust</span>
+              </span>
+              <h1 class="font-display text-display-lg text-light-on-primary text-balance" data-design-text-token="display-lg">
+                Journeys crafted for every generation.
+              </h1>
+              <p class="text-body-lg text-light-on-primary-container text-pretty max-w-prose" data-design-text-token="body-lg">
+                Customised tour packages, seamless flight and hotel bookings, and end-to-end visa and passport appointments—managed by dedicated travel specialists.
+              </p>
+              <div class="flex flex-wrap items-center gap-4 pt-2">
+                <!-- COMPONENT: button-primary -->
+                <a href="../tour-packages/TourPackages.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg transition-colors duration-state-change hover:opacity-90">
+                  <span data-design-text-token="label-lg">Explore Tour Packages</span>
+                </a>
+                <!-- COMPONENT: button-secondary -->
+                <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="document.getElementById(&#39;quote-modal&#39;).classList.remove(&#39;hidden&#39;)" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded border border-light-on-primary/50 bg-light-scrim/40 text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-scrim/60">
+                  <span data-design-text-token="label-lg">Request Custom Quote</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Unified Booking & Search Dock -->
+        <div class="max-w-[1280px] mx-auto px-8 -mt-14 relative z-20">
+          <div class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-6 shadow-md flex flex-col gap-5">
+            <!-- COMPONENT: tabs-with-icon -->
+            <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon">
+              <div role="tablist" aria-label="Travel booking modes" class="inline-flex flex-wrap items-center gap-2 p-1.5 rounded-lg bg-light-surface-container-low border border-light-outline-variant">
+                <button role="tab" type="button" aria-selected="true" onclick="switchHeroTab(&#39;packages&#39;, this)" class="hero-tab inline-flex items-center gap-2 px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">luggage</span>
+                  <span data-design-text-token="label-lg">Tour Packages</span>
+                </button>
+                <button role="tab" type="button" aria-selected="false" onclick="switchHeroTab(&#39;flights&#39;, this)" class="hero-tab inline-flex items-center gap-2 px-4 py-2 rounded text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">flight</span>
+                  <span data-design-text-token="label-lg">Flights</span>
+                </button>
+                <button role="tab" type="button" aria-selected="false" onclick="switchHeroTab(&#39;hotels&#39;, this)" class="hero-tab inline-flex items-center gap-2 px-4 py-2 rounded text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">hotel</span>
+                  <span data-design-text-token="label-lg">Hotels</span>
+                </button>
+                <button role="tab" type="button" aria-selected="false" onclick="switchHeroTab(&#39;visa&#39;, this)" class="hero-tab inline-flex items-center gap-2 px-4 py-2 rounded text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">badge</span>
+                  <span data-design-text-token="label-lg">Visa &amp; Passport</span>
+                </button>
+              </div>
+            </div>
+
+            <form action="../tour-packages/TourPackages.html" class="grid grid-cols-1 md:grid-cols-12 gap-4 items-end">
+              <div class="md:col-span-4">
+                <!-- COMPONENT: input-field-icon -->
+                <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+                  <span id="hero-dest-label" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Where do you want to travel?</span>
+                  <div class="relative flex items-center">
+                    <span aria-hidden="true" class="material-symbols-outlined absolute left-3 text-light-on-surface-variant text-title-lg">explore</span>
+                    <input id="hero-dest-input" type="text" placeholder="Switzerland, Kyoto, Bali, or Dubai" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-3.5 py-2.5 text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                  </div>
+                </label>
+              </div>
+              <div class="md:col-span-3">
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Preferred dates</span>
+                  <input type="text" value="May 14 – May 22, 2027" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary tabular-nums">
+                </label>
+              </div>
+              <div class="md:col-span-3">
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Travelers</span>
+                  <select class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                    <option>2 Adults, 2 Children (Family)</option>
+                    <option>2 Adults (Couple / Enthusiast)</option>
+                    <option>4+ Adults (Multi-Gen Group)</option>
+                    <option>Solo Explorer</option>
+                  </select>
+                </label>
+              </div>
+              <div class="md:col-span-2">
+                <button type="submit" id="hero-submit-btn" class="w-full inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+                  <span data-design-text-token="label-lg">Search</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5 Core Services Overview -->
+      <section class="max-w-[1280px] mx-auto px-8 w-full flex flex-col gap-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="flex flex-col gap-2 max-w-2xl">
+            <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Every travel detail, handled under one roof</h2>
+            <p class="text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Whether you are coordinating a three-generation family holiday or a solo cultural deep-dive, our specialists manage routes, stays, and paperwork together.
+            </p>
+          </div>
+          <button type="button" onclick="document.getElementById(&#39;quote-modal&#39;).classList.remove(&#39;hidden&#39;)" class="self-start md:self-auto inline-flex items-center gap-2 text-light-primary font-label text-label-lg hover:underline">
+            <span data-design-text-token="label-lg">Plan a custom itinerary</span>
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-5 items-stretch">
+          <a href="../tour-packages/TourPackages.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="lg:col-span-2 h-full rounded-lg bg-light-surface-container-low border border-light-outline-variant p-5 flex flex-col justify-between gap-4 transition-colors duration-state-change hover:bg-light-surface-container-lowest hover:border-light-primary">
+            <div class="flex flex-col gap-3">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary text-light-on-primary">
+                <span class="material-symbols-outlined" aria-hidden="true">luggage</span>
+              </span>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Customised Tour Packages</h3>
+              <p class="text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Tailor-made family &amp; enthusiast itineraries paced to your preferences.</p>
+            </div>
+            <span class="inline-flex items-center gap-1 text-light-primary font-label text-label-md" data-design-text-token="label-md">Explore <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span></span>
+          </a>
+
+          <a href="../flight-hotel-booking/FlightHotelBooking.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="lg:col-span-2 h-full rounded-lg bg-light-surface-container-low border border-light-outline-variant p-5 flex flex-col justify-between gap-4 transition-colors duration-state-change hover:bg-light-surface-container-lowest hover:border-light-primary">
+            <div class="flex flex-col gap-3">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary text-light-on-primary">
+                <span class="material-symbols-outlined" aria-hidden="true">flight_takeoff</span>
+              </span>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Flight Booking</h3>
+              <p class="text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Flexible multi-city fares, adjacent family seating, and 24/7 rebooking support.</p>
+            </div>
+            <span class="inline-flex items-center gap-1 text-light-primary font-label text-label-md" data-design-text-token="label-md">Search Fares <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span></span>
+          </a>
+
+          <a href="../flight-hotel-booking/FlightHotelBooking.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="lg:col-span-2 h-full rounded-lg bg-light-surface-container-low border border-light-outline-variant p-5 flex flex-col justify-between gap-4 transition-colors duration-state-change hover:bg-light-surface-container-lowest hover:border-light-primary">
+            <div class="flex flex-col gap-3">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary text-light-on-primary">
+                <span class="material-symbols-outlined" aria-hidden="true">hotel</span>
+              </span>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Hotel Booking</h3>
+              <p class="text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Vetted family suites, interconnecting rooms, and boutique stays worldwide.</p>
+            </div>
+            <span class="inline-flex items-center gap-1 text-light-primary font-label text-label-md" data-design-text-token="label-md">Browse Stays <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span></span>
+          </a>
+
+          <a href="../visa-passport/VisaPassportHub.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="lg:col-span-3 h-full rounded-lg bg-light-surface-container-low border border-light-outline-variant p-5 flex flex-col justify-between gap-4 transition-colors duration-state-change hover:bg-light-surface-container-lowest hover:border-light-primary">
+            <div class="flex flex-col gap-3">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-secondary-container text-light-on-secondary-container">
+                <span class="material-symbols-outlined" aria-hidden="true">fact_check</span>
+              </span>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">All Visa Services</h3>
+              <p class="text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Schengen, UK, US, UAE, Japan &amp; e-Visas with complete checklist review.</p>
+            </div>
+            <span class="inline-flex items-center gap-1 text-light-primary font-label text-label-md" data-design-text-token="label-md">Check Eligibility <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span></span>
+          </a>
+
+          <a href="../visa-passport/VisaPassportHub.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="lg:col-span-3 h-full rounded-lg bg-light-surface-container-low border border-light-outline-variant p-5 flex flex-col justify-between gap-4 transition-colors duration-state-change hover:bg-light-surface-container-lowest hover:border-light-primary">
+            <div class="flex flex-col gap-3">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-secondary-container text-light-on-secondary-container">
+                <span class="material-symbols-outlined" aria-hidden="true">event_available</span>
+              </span>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Passport Appointment</h3>
+              <p class="text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Priority appointment scheduling for fresh, minor, and renewal passports.</p>
+            </div>
+            <span class="inline-flex items-center gap-1 text-light-primary font-label text-label-md" data-design-text-token="label-md">Book Slot <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span></span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Curated Family & Enthusiast Tour Packages -->
+      <section class="max-w-[1280px] mx-auto px-8 w-full flex flex-col gap-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="flex flex-col gap-2">
+            <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Signature Customisable Packages</h2>
+            <p class="text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Start from a proven route and adapt hotels, pace, or excursions with our team.</p>
+          </div>
+          <a href="../tour-packages/TourPackages.html" class="self-start md:self-auto px-5 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">View All 18 Packages</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+          <!-- Package 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+            <div>
+              <div class="relative h-56 overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCSqVucpPTSE0_FVgj2C8hRUMtUAxi8lXsa_OMQLYsoRRNf2aERSVepbR92A3R7A5ok6askbQ2ab2vnQ-xw-p3gBt5IvC_pRpRX2S6s4sWPZmZTZuTuPCsA18HwD8UUJo-sW5Sq-RrLJ1DSezyPjBgEa0n3WYWgfu_nLPj33CZD72zpEdrsSvT_E13x-6DRDeXQLfQBR257QKeAH0kan5_VKe80E7MARriZzVt6G4fX3jrCY8X4kQ4" alt="Scenic mountain train in the Swiss Alps" class="w-full h-full object-cover" data-stitch-original-src="6b91639ebf85ba0c===../../images/pkg_swiss_alps.jpg">
+                <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Family Favorite</span>
+              </div>
+              <div class="p-6 flex flex-col gap-3">
+                <div class="flex items-center justify-between text-body-sm text-light-on-surface-variant tabular-nums">
+                  <span data-design-text-token="body-sm">8 Days / 7 Nights</span>
+                  <span data-design-text-token="body-sm">Zurich · Lucerne · Zermatt</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Swiss Alps Family Rail</h3>
+                <p class="text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">First-class Swiss Travel Pass, glacier cable cars, and lakeside family chalets with breakfast included.</p>
+              </div>
+            </div>
+            <footer class="px-6 py-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+              <div class="flex flex-col">
+                <span class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Starting from</span>
+                <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">$2,180 / person</span>
+              </div>
+              <a href="../tour-packages/TourPackages.html" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Customise Trip</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Package 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+            <div>
+              <div class="relative h-56 overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA5jOd34XZfB7h7zH2-WwLAuj1nYlvRa96xto1xdm5I_daRBT0IsYvhalnXn9QxHF4Txa3zUwMCrTDaoTtHY0d7oOSnpH7uT27GDVKJIXa7cW_mpZaHXTDIx1r9pRO9-bDSHIz1l6oD8OhFYcCIxR_MT5uimYqitr9xl_xZf06hAK0dOjrkazS7dXb8rAXMTeRchxgcDhqin_yue0ldimrCG7fbVdlTKsybDn4-KX7dj435Cv8pPsXvSFNl" alt="Lantern-lit wooden street in Kyoto" class="w-full h-full object-cover" data-stitch-original-src="580fbc8525f07466===../../images/pkg_kyoto_culture.jpg">
+                <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">Travel Enthusiast</span>
+              </div>
+              <div class="p-6 flex flex-col gap-3">
+                <div class="flex items-center justify-between text-body-sm text-light-on-surface-variant tabular-nums">
+                  <span data-design-text-token="body-sm">10 Days / 9 Nights</span>
+                  <span data-design-text-token="body-sm">Tokyo · Kyoto · Hakone</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Japan Heritage &amp; Rail</h3>
+                <p class="text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Shinkansen green car passes, private tea ceremony in Gion, and ryokan stay near Mount Fuji.</p>
+              </div>
+            </div>
+            <footer class="px-6 py-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+              <div class="flex flex-col">
+                <span class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Starting from</span>
+                <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">$2,640 / person</span>
+              </div>
+              <a href="../tour-packages/TourPackages.html" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Customise Trip</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Package 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+            <div>
+              <div class="relative h-56 overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBAgg-5lgSFso3kOHRTW9V32b_aB3Wm411ppB4pnr8ykyEhgU5CQjjX5qmJYMyh0brbZ74YbaR2Mv38Gdy4iu9lM39haHD_Jc4NvzR_DbiwhFKCsiy_1fz9mQ5FGgppgYPFjsImfjmkdczePnLX6mpiRYyq4B6LEKO36Hces1M-ep1NJj770uzkyWwRM1G0m0xO82JsjWwyLnsKRNwa34ipd6tX-4wJtZzQ6b1jKXNdGcoZzDMq3jc" alt="Tropical family resort villa pool in Bali" class="w-full h-full object-cover" data-stitch-original-src="b16d4c71b4c1e382===../../images/pkg_bali_villa.jpg">
+                <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Multi-Gen Retreat</span>
+              </div>
+              <div class="p-6 flex flex-col gap-3">
+                <div class="flex items-center justify-between text-body-sm text-light-on-surface-variant tabular-nums">
+                  <span data-design-text-token="body-sm">6 Days / 5 Nights</span>
+                  <span data-design-text-token="body-sm">Ubud · Nusa Dua</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Bali Private Villa Escape</h3>
+                <p class="text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Two-bedroom pool villas, dedicated chauffeur, gentle rice-terrace walks, and kid-safe coastal clubs.</p>
+              </div>
+            </div>
+            <footer class="px-6 py-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+              <div class="flex flex-col">
+                <span class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Starting from</span>
+                <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">$1,390 / person</span>
+              </div>
+              <a href="../tour-packages/TourPackages.html" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Customise Trip</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- Visa & Passport Fast-Track Banner -->
+      <section class="max-w-[1280px] mx-auto px-8 w-full">
+        <div class="rounded-xl bg-light-primary text-light-on-primary p-8 md:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 flex flex-col gap-4">
+            <span class="self-start px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Zero-Stress Paperwork</span>
+            <h2 class="font-headline text-headline-lg text-light-on-primary text-balance" data-design-text-token="headline-lg">All Visa Services &amp; Passport Appointments</h2>
+            <p class="text-body-lg text-light-on-primary-container text-pretty" data-design-text-token="body-lg">
+              Avoid embassy rejections and slot delays. Our visa desk handles Schengen, UK, US, Australia, and Japan filings alongside priority passport renewal appointments.
+            </p>
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="../visa-passport/VisaPassportHub.html" class="px-6 py-3 rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+                <span data-design-text-token="label-lg">Open Visa &amp; Passport Hub</span>
+              </a>
+              <button type="button" onclick="document.getElementById(&#39;quote-modal&#39;).classList.remove(&#39;hidden&#39;)" class="px-6 py-3 rounded border border-light-on-primary/40 text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Book Document Review</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 grid grid-cols-2 gap-4">
+            <div class="rounded-lg bg-light-primary-container p-5 flex flex-col gap-1">
+              <span class="font-headline text-display-md text-light-secondary-container tabular-nums" data-design-text-token="display-md">65+</span>
+              <span class="text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">Countries with active visa desks</span>
+            </div>
+            <div class="rounded-lg bg-light-primary-container p-5 flex flex-col gap-1">
+              <span class="font-headline text-display-md text-light-secondary-container tabular-nums" data-design-text-token="display-md">24/7</span>
+              <span class="text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">Live trip &amp; flight desk support</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Verified Rating & Traveler Reviews -->
+      <section class="max-w-[1280px] mx-auto px-8 w-full flex flex-col gap-6">
+        <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-5 flex flex-col gap-3">
+            <div class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">star</span>
+              <span>5.0 / 5.0 · 12 Verified Reviews</span>
+            </div>
+            <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Trusted by families &amp; travelers</h2>
+            <p class="text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Rated 5.0 stars for Velvet Routes Holidays. Every itinerary, flight, hotel, and visa file is backed by real human support.
+            </p>
+          </div>
+
+          <div class="lg:col-span-7">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-6 flex flex-col gap-4 shadow-sm">
+              <div class="flex items-center justify-between gap-4">
+                <div class="flex items-center gap-1 text-light-secondary" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+                <span class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Verified Traveler Review</span>
+              </div>
+              <p class="text-body-lg text-light-on-surface text-pretty" data-design-text-token="body-lg">
+                “Our trip to Kashmir with Velvet Routes was simply magical. Every detail was taken care of, from comfortable stays to guided tours. The team made sure we felt safe, relaxed, and enjoyed every moment. Truly a lifetime experience!”
+              </p>
+              <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+                <span class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Rohan Singh</span>
+                <span class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Kashmir Family Tour</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-light-surface-container-low border-t border-light-outline-variant mt-auto">
+      <div class="max-w-[1280px] mx-auto px-8 py-12 grid grid-cols-1 md:grid-cols-12 gap-8">
+        <div class="md:col-span-4 flex flex-col gap-3">
+          <div class="flex items-center gap-3">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrASgm7F6bMRkLkdHpy67t9YEjA7A5KC6m2JdWiZ4Kn9hE9kDhYfiVtRKcJXJU1ynmX0JJ7oYiMaFvYZVHzqKORvWqzevT06ABi9Fq9iQaZJnRjn3UCQ3oku1en1Vk5z_h1xJlUNZmA7Mul3aMX1py0LY-uPMXXBYLS8wkxpR49yw6YTIodbanHp3z31rgPQTgz-RHCrLjpBinTrOr561I5orTuYZyrzbV3sivnKOu3DdzX6IZSSyQCd1w" alt="Velvet Routes Holidays" class="h-10 w-10 rounded-full object-cover border-2 border-gold-accent" data-stitch-original-src="e48aa1a390e1a77f===../../uploads/logo-vr-updated-1-1-d65e1d.png">
+            <div class="flex flex-col">
+              <span class="font-headline font-bold text-headline-md text-light-primary leading-none tracking-tight" data-design-text-token="headline-md">Velvet Routes</span>
+              <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-secondary uppercase tracking-widest mt-0.5" data-design-text-token="label-sm">
+                <span class="w-3 h-px bg-gold-accent" aria-hidden="true"></span>
+                Holidays
+                <span class="w-3 h-px bg-gold-accent" aria-hidden="true"></span>
+              </span>
+            </div>
+          </div>
+          <p class="text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+            Where every travel starts with trust. Bespoke family holidays, enthusiast expeditions, flight &amp; hotel bookings, and complete visa &amp; passport concierge.
+          </p>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-2">
+          <h4 class="font-label text-label-md text-light-on-surface uppercase tracking-wider" data-design-text-token="label-md">Travel Services</h4>
+          <a href="../tour-packages/TourPackages.html" class="text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Customised Tour Packages</a>
+          <a href="../flight-hotel-booking/FlightHotelBooking.html" class="text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Flight &amp; Hotel Booking</a>
+          <a href="../visa-passport/VisaPassportHub.html" class="text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">All Visa Services</a>
+          <a href="../visa-passport/VisaPassportHub.html" class="text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Passport Appointments</a>
+        </div>
+
+        <div class="md:col-span-5 flex flex-col gap-2">
+          <h4 class="font-label text-label-md text-light-on-surface uppercase tracking-wider" data-design-text-token="label-md">Concierge Desk</h4>
+          <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">2C, Sreekrishnapadam, Sastha Road, Thiruvambady, Thrissur, Kerala</p>
+          <p class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">reservations@velvetrouteholidays.com · +918301814424</p>
+          <p class="text-body-sm text-light-on-surface-variant flex items-center gap-1.5" data-design-text-token="body-sm">
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">photo_camera</span>
+            <span>Instagram: @vr_velvetroutes</span>
+          </p>
+          <a href="https://wa.me/918301814424?text=Hello%20Velvet%20Routes%20Holidays%2C%20I%20would%20like%20to%20plan%20a%20trip." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-body-sm font-label text-success hover:underline self-start" data-design-text-token="body-sm">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span>WhatsApp Concierge: +918301814424</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp Quick-Chat Button -->
+    <a href="https://wa.me/918301814424?text=Hello%20Velvet%20Routes%20Holidays%2C%20I%20would%20like%20to%20enquire%20about%20a%20holiday%20package." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp with Velvet Routes Holidays" class="fixed bottom-6 right-6 z-40 inline-flex items-center gap-2 px-5 py-3 rounded-full bg-success text-light-on-primary font-label text-label-lg shadow-lg hover:opacity-95 transition-opacity duration-state-change">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+      <span data-design-text-token="label-lg">WhatsApp Us</span>
+    </a>
+
+    <!-- Custom Trip Quote Modal -->
+    <div id="quote-modal" class="hidden fixed inset-0 z-50 bg-light-scrim/60 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="quote-modal-title">
+      <div class="w-full max-w-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-6 shadow-xl flex flex-col gap-5">
+        <div class="flex items-start justify-between gap-4">
+          <div class="flex flex-col gap-1">
+            <h3 id="quote-modal-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Request a Custom Trip Quote</h3>
+            <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Share your travel goals to message our senior advisors directly on WhatsApp.</p>
+          </div>
+          <button type="button" aria-label="Close dialog" onclick="document.getElementById(&#39;quote-modal&#39;).classList.add(&#39;hidden&#39;)" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <form onsubmit="event.preventDefault(); sendQuoteWhatsApp(this);" class="flex flex-col gap-4">
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Full name</span>
+            <input id="quote-name" type="text" required placeholder="e.g., Ananya Mehta" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Destination or service</span>
+              <input id="quote-dest" type="text" required placeholder="e.g., Europe + Schengen Visa" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Phone or WhatsApp</span>
+              <input id="quote-phone" type="tel" required placeholder="+91 98765 43210" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+          </div>
+          <div id="quote-success" class="hidden rounded p-3 bg-light-tertiary-container text-light-on-tertiary-container text-body-sm flex items-center justify-between gap-2" data-design-text-token="body-sm">
+            <span>Opening WhatsApp with your trip details.</span>
+            <a id="quote-wa-link" href="https://wa.me/918301814424" target="_blank" rel="noopener noreferrer" class="font-label underline shrink-0">Open Chat</a>
+          </div>
+          <div class="flex items-center justify-end gap-3 pt-2">
+            <button type="button" onclick="document.getElementById(&#39;quote-modal&#39;).classList.add(&#39;hidden&#39;)" class="px-4 py-2.5 rounded border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low">
+              <span data-design-text-token="label-lg">Cancel</span>
+            </button>
+            <button type="submit" class="inline-flex items-center gap-2 px-6 py-2.5 rounded bg-success text-light-on-primary font-label text-label-lg hover:opacity-95">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg">Send on WhatsApp</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function sendQuoteWhatsApp() {
+      var name = document.getElementById('quote-name').value.trim();
+      var dest = document.getElementById('quote-dest').value.trim();
+      var phone = document.getElementById('quote-phone').value.trim();
+      var msg = 'Hello Velvet Routes Holidays, I would like a custom trip quote.%0AName: ' + encodeURIComponent(name) + '%0ADestination/Service: ' + encodeURIComponent(dest) + '%0APhone: ' + encodeURIComponent(phone);
+      var url = 'https://wa.me/918301814424?text=' + msg;
+      document.getElementById('quote-wa-link').href = url;
+      document.getElementById('quote-success').classList.remove('hidden');
+      window.open(url, '_blank', 'noopener,noreferrer');
+    }
+
+    function switchHeroTab(mode, btn) {
+      document.querySelectorAll('.hero-tab').forEach(function (el) {
+        el.setAttribute('aria-selected', 'false');
+        el.classList.remove('bg-light-primary', 'text-light-on-primary');
+        el.classList.add('text-light-on-surface-variant');
+      });
+      btn.setAttribute('aria-selected', 'true');
+      btn.classList.add('bg-light-primary', 'text-light-on-primary');
+      btn.classList.remove('text-light-on-surface-variant');
+
+      var label = document.getElementById('hero-dest-label');
+      var input = document.getElementById('hero-dest-input');
+      var form = input.closest('form');
+      if (mode === 'flights') {
+        label.textContent = 'Departure & arrival cities';
+        input.placeholder = 'New York (JFK) to Zurich (ZRH)';
+        form.action = '../flight-hotel-booking/FlightHotelBooking.html';
+      } else if (mode === 'hotels') {
+        label.textContent = 'City or resort area';
+        input.placeholder = 'Lucerne, Kyoto, or Ubud';
+        form.action = '../flight-hotel-booking/FlightHotelBooking.html';
+      } else if (mode === 'visa') {
+        label.textContent = 'Destination country or passport service';
+        input.placeholder = 'Schengen Visa, UK Visa, or Passport Renewal';
+        form.action = '../visa-passport/VisaPassportHub.html';
+      } else {
+        label.textContent = 'Where do you want to travel?';
+        input.placeholder = 'Switzerland, Kyoto, Bali, or Dubai';
+        form.action = '../tour-packages/TourPackages.html';
+      }
+    }
+  </script>
+
+
+</body></html>
